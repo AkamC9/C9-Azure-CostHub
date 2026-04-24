@@ -50,10 +50,9 @@ function App() {
           </div>
         ) : null}
       </div>
-
       {/* Main Content */}
       {isAuthenticated ? (
-        <Dashboard />
+        <Dashboard account={accounts[0]} instance={instance} />
       ) : (
         <div
           style={{
